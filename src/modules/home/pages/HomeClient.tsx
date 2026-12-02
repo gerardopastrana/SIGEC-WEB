@@ -26,7 +26,6 @@ import { PropertyApiRepository } from "../../properties/infrastructure/repositor
 import type { Property } from "../../properties/domain/entities/property.entity";
 import { optimizedImage } from "../../properties/presentation/admin/image-url";
 import { PROPERTY_TYPE_LABELS } from "../../properties/presentation/admin/property-labels";
-import { useMyRequests } from "../../requests/presentation/client/hooks/use-my-requests";
 import PromoAd from "../../../components/promo/PromoAd";
 
 type Option = {
